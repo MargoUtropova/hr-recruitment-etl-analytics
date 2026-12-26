@@ -1,0 +1,4 @@
+apache-airflow>=2.10.0
+pandas>=2.0.0
+clickhouse-connect>=0.7.0
+environs>=11.0.0

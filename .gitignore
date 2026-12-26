@@ -1,0 +1,9 @@
+#  files and folders
+.env
+venv/
+.clickhouse/
+airflow/
+__pycache__/
+*.pyc
+data/*.csv
+data/raw/*.csv
